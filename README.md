@@ -1,73 +1,58 @@
 <p align="center">
-  <img src="assets/header-v2.svg" width="100%" alt="A notebook cell that introduces Aayushi Save: Data Analyst, AI Developer, MTech in Computer Engineering, based in Mumbai" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg"><img src="assets/light/hero.svg" width="100%" alt="Aayushi Save, Data Analyst and AI Developer in Mumbai. MTech CGPA 9.27, 96.89 percent retrieval accuracy in TruthLens AI, 50 plus regulatory circulars parsed, 29 public repositories"></picture>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/aayushi-save"><b>LinkedIn</b></a> &nbsp;&middot;&nbsp;
-  <a href="https://github.com/aayushi-29?tab=repositories"><b>All repositories</b></a> &nbsp;&middot;&nbsp;
-  <a href="#featured-work"><b>Featured work</b></a> &nbsp;&middot;&nbsp;
-  <a href="#notebook-shelf"><b>Notebook shelf</b></a>
+  <a href="https://linkedin.com/in/aayushi-save"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/aayushi-29?tab=repositories"><b>All repositories</b></a> &nbsp;·&nbsp;
+  <a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;
+  <a href="#notebooks"><b>ML notebooks</b></a>
 </p>
 
-### Hi, I'm Aayushi
+I'm finishing an MTech in Computer Engineering at DJ Sanghvi College of Engineering, Mumbai, after a Data Analyst internship at Food Monk Innovations (SQL, Excel, Power BI, AWS). My MTech research, [TAARR](https://github.com/aayushi-29/RBI), reasons over RBI and SEBI regulations. I like the whole path from raw data to a decision, and I build the tools that sit at the end of it.
 
-I'm a Data Analyst and AI developer finishing an MTech in Computer Engineering at DJ Sanghvi College of Engineering, Mumbai. I like the whole path from raw data to a decision: cleaning and exploring it, building the model, and then shipping a dashboard or an app that someone actually uses.
-
-- **Now:** MTech research on reasoning over RBI and SEBI regulations ([TAARR](https://github.com/aayushi-29/RBI))
-- **Recently:** Data Analyst Intern at Food Monk Innovations, working with SQL, Excel, Power BI and AWS
-- **Interested in:** NLP, retrieval and LLM apps, explainable ML, and analytics that people can act on
-- **Open to:** data analyst, data science and AI developer roles
+<h2 id="projects">Projects</h2>
 
 <p align="center">
-  <img src="assets/describe-v2.svg" width="100%" alt="Summary table: MTech CGPA 9.27, BE CGPA 8.28, 96.89 percent retrieval accuracy in TruthLens AI, 700 plus multilingual records, 50 plus regulatory circulars parsed, 29 public repos, 1 registered design, 5 certifications" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-truthlens.svg"><img src="assets/light/p-truthlens.svg" width="48%" alt="TruthLens AI: Real-time multilingual misinformation detection with evidence-based credibility scores, virality prediction and explainable AI."></picture>
+  <a href="https://github.com/aayushi-29/RBI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-taarr.svg"><img src="assets/light/p-taarr.svg" width="48%" alt="TAARR: Answers which version of a regulation applied on a date, whether it applies to an entity, and why. A rules engine decides; an LLM only explains."></picture></a>
 </p>
-
-<h2 id="featured-work"><code>In [3]</code> Featured work</h2>
-
-| Project | What it does | Built with |
-|---|---|---|
-| **TruthLens AI** | Real-time multilingual misinformation detection. A hybrid of TF-IDF, Logistic Regression and FAISS reaches **96.89%** semantic retrieval accuracy, with evidence-based credibility scores across five categories, virality prediction and explainable AI in a live dashboard. | Python, Scikit-learn, FAISS, Streamlit |
-| [**TAARR**](https://github.com/aayushi-29/RBI) | MTech research prototype. Answers which version of an RBI or SEBI clause applied on a given date, whether it applies to a given entity, and why, with clause-level evidence. A deterministic engine decides; an LLM only helps extract and explain. | Python, NLP, rules engine |
-| [**RegTech Copilot**](https://github.com/aayushi-29/RegTech-Copilot) | AI compliance assistant. An OCR pipeline pulls requirements, deadlines and penalties out of **50+** GST, RBI and SEBI circulars, and REST APIs put the tasks on Google Calendar. | FastAPI, React, LangChain, OCR |
-| [**Hallucination Detection**](https://github.com/aayushi-29/Hallucination_Detection) | Checks an LLM's answer claim by claim, scores how much of it is hallucinated, and rewrites it with corrections. | Python, LLMs, Streamlit |
-| [**Flash-Sale Order System**](https://github.com/aayushi-29/flash-sale-zero-oversell) | Sells a limited stock to tens of thousands of buyers in seconds without overselling a single unit. Waiting room, payment saga, live alerts and sales analytics in ClickHouse. | Go, Redis, Kafka, Postgres, gRPC |
-| [**Inkwell**](https://github.com/aayushi-29/Inkwell) | Real-time collaborative editor: live cursors, offline editing, and conflict-free merging across several servers. | TypeScript, Yjs (CRDT), Node, Redis, Postgres |
-| [**Splitmint**](https://github.com/aayushi-29/Splitwise) &middot; [live](https://splitmint-alpha.vercel.app) | Shared expenses for flatmates and trips: five ways to split, bill scanning with OCR, UPI payments and the fewest payments to settle up. | Java, Spring Boot, React, Postgres, Tesseract |
-| [**Food Monk ERP**](https://github.com/aayushi-29/FM-ERP) | Role-based ERP for a food product company: CRM, projects, product formulations and trials, documents, costing and invoices. | TypeScript |
-
 <p align="center">
-  <img src="assets/toolkit-v2.svg" width="100%" alt="Toolkit. Analyse: Python, SQL, Pandas, NumPy, Excel, Statistics, ETL, Jupyter. Visualise: Power BI, SAP Analytics Cloud, Google Analytics, Streamlit, Dashboards. Model: Scikit-learn, NLP, Deep Learning, LLMs, RAG, LangChain, FAISS, Embeddings. Ship: FastAPI, REST APIs, React, JavaScript, TypeScript, Go, AWS S3 and RDS, Git" />
+  <a href="https://github.com/aayushi-29/RegTech-Copilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-regtech.svg"><img src="assets/light/p-regtech.svg" width="48%" alt="RegTech Copilot: An OCR pipeline pulls requirements, deadlines and penalties out of GST, RBI and SEBI circulars and schedules them on Google Calendar."></picture></a>
+  <a href="https://github.com/aayushi-29/Hallucination_Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-hallucination.svg"><img src="assets/light/p-hallucination.svg" width="48%" alt="Hallucination Detection: Checks an LLM answer claim by claim, scores how much of it is hallucinated, and rewrites it with corrections."></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aayushi-29/flash-sale-zero-oversell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-flashsale.svg"><img src="assets/light/p-flashsale.svg" width="48%" alt="Flash-Sale Order System: Sells a limited stock to tens of thousands of buyers in seconds, with a waiting room, payment saga and sales analytics in ClickHouse."></picture></a>
+  <a href="https://github.com/aayushi-29/Inkwell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-inkwell.svg"><img src="assets/light/p-inkwell.svg" width="48%" alt="Inkwell: A collaborative editor with live cursors and offline editing that merges cleanly across several servers."></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/aayushi-29/Splitwise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-splitmint.svg"><img src="assets/light/p-splitmint.svg" width="48%" alt="Splitmint: Shared expenses for flatmates and trips: bill scanning with OCR, UPI payments and the fewest payments to settle up."></picture></a>
+  <a href="https://github.com/aayushi-29/FM-ERP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/p-foodmonk.svg"><img src="assets/light/p-foodmonk.svg" width="48%" alt="Food Monk ERP: Role-based ERP for a food product company: CRM, projects, formulations and trials, documents, costing and invoices."></picture></a>
 </p>
 
 <p align="center">
-  <img src="assets/languages-v2.svg" width="100%" alt="Bar chart of the main language of each public repo: Jupyter Notebook 10, HTML 4, TypeScript 3, JavaScript 3, Java 2, Python 2, Go 1" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" width="100%" alt="Toolkit. Analyse: Python, SQL, Pandas, NumPy, Excel, Statistics, ETL. Visualise: Power BI, SAP Analytics Cloud, Google Analytics, Streamlit. Model: Scikit-learn, NLP, Deep Learning, LLMs, RAG, LangChain, FAISS. Ship: FastAPI, React, TypeScript, Go, AWS S3 and RDS, Git"></picture>
 </p>
 
 <p align="center">
-  <img src="assets/journey-v2.svg" width="100%" alt="Timeline: BE in Computer Engineering at St. John from December 2021 to June 2025, design registered in September 2025, MTech at DJ Sanghvi from September 2025 to June 2027, Data Analyst Intern at Food Monk Innovations from January to April 2026" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/languages.svg"><img src="assets/light/languages.svg" width="48%" alt="Donut chart of the main language in 25 public repos: Jupyter Notebook 10, HTML 4, TypeScript 3, JavaScript 3, Java 2, Python 2, Go 1"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/certs.svg"><img src="assets/light/certs.svg" width="48%" alt="Certifications: two SAP certifications, Master Generative AI, Power BI Essential Training, Data Science Training, and a registered design for an adaptive learning device for children with ADHD, September 2025"></picture>
 </p>
 
-<h2><code>In [7]</code> Certifications and research</h2>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/journey.svg"><img src="assets/light/journey.svg" width="100%" alt="Timeline: BE at St. John 2021 to 2025, design registered September 2025, MTech at DJ Sanghvi 2025 to 2027, Data Analyst Intern at Food Monk Innovations January to April 2026"></picture>
+</p>
 
-- **SAP Certified:** Positioning SAP Business Technology Platform in SAP Business Suite
-- **SAP Certified:** Data Analyst, SAP Analytics Cloud
-- **Master Generative AI** (Great Learning) &middot; **Power BI Essential Training** (LinkedIn Learning) &middot; **Data Science Training** (Internshala)
-- **Registered design:** Computer-based educational device for adaptive learning in children with ADHD, using machine learning classification. Design No. 474861-001, Intellectual Property India, September 2025.
+<h2 id="notebooks">ML notebooks</h2>
 
-<h2 id="notebook-shelf"><code>In [8]</code> Notebook shelf</h2>
-
-Smaller machine learning notebooks, each one a full loop of EDA, features, model and evaluation:
-[Credit card fraud detection](https://github.com/aayushi-29/CODSOFT_Task_No._05_Credit_Card_Fraud_Detection) &middot;
-[Sales prediction](https://github.com/aayushi-29/CODSOFT_Task_No._04_Sales_Prediction) &middot;
-[Movie rating prediction](https://github.com/aayushi-29/CODSOFT_Task_No._02_Movie_Rating) &middot;
-[Titanic survival](https://github.com/aayushi-29/CODSOFT_Task_No._01_Titanic_Survival) &middot;
-[Car price prediction](https://github.com/aayushi-29/oibsip_taskno_03_CAR-PRICE-PREDICTION) &middot;
-[Email spam detection](https://github.com/aayushi-29/oibsip_taskno_04_EMAIL-SPAM-DETECTION) &middot;
-[Unemployment analysis](https://github.com/aayushi-29/oibsip_taskno_02_UNEMPLOYMENT-ANALYSIS) &middot;
+Smaller notebooks, each a full loop of EDA, features, model and evaluation:
+[Credit card fraud detection](https://github.com/aayushi-29/CODSOFT_Task_No._05_Credit_Card_Fraud_Detection) ·
+[Sales prediction](https://github.com/aayushi-29/CODSOFT_Task_No._04_Sales_Prediction) ·
+[Movie rating prediction](https://github.com/aayushi-29/CODSOFT_Task_No._02_Movie_Rating) ·
+[Titanic survival](https://github.com/aayushi-29/CODSOFT_Task_No._01_Titanic_Survival) ·
+[Car price prediction](https://github.com/aayushi-29/oibsip_taskno_03_CAR-PRICE-PREDICTION) ·
+[Email spam detection](https://github.com/aayushi-29/oibsip_taskno_04_EMAIL-SPAM-DETECTION) ·
+[Unemployment analysis](https://github.com/aayushi-29/oibsip_taskno_02_UNEMPLOYMENT-ANALYSIS) ·
 [Iris classification](https://github.com/aayushi-29/oibsip_taskno_01_IRIS-FLOWER-CLASSIFICATION)
 
-<p align="center">
-  <img src="assets/footer-v2.svg" width="100%" alt="An empty notebook cell: your dataset, my notebook, let's talk" />
-  <br/>
-  <a href="https://linkedin.com/in/aayushi-save">Say hello on LinkedIn</a>
-</p>
+<p align="center"><a href="https://linkedin.com/in/aayushi-save"><b>Say hello on LinkedIn</b></a></p>
