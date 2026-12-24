@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="A notebook cell that introduces Aayushi Save: Data Analyst, AI Developer, MTech in Computer Engineering, based in Mumbai" />
+  <img src="assets/header-v2.svg" width="100%" alt="A notebook cell that introduces Aayushi Save: Data Analyst, AI Developer, MTech in Computer Engineering, based in Mumbai" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ I'm a Data Analyst and AI developer finishing an MTech in Computer Engineering a
 - **Open to:** data analyst, data science and AI developer roles
 
 <p align="center">
-  <img src="assets/describe.svg" width="100%" alt="Summary table: MTech CGPA 9.27, BE CGPA 8.28, 96.89 percent retrieval accuracy in TruthLens AI, 700 plus multilingual records, 50 plus regulatory circulars parsed, 29 public repos, 1 registered design, 5 certifications" />
+  <img src="assets/describe-v2.svg" width="100%" alt="Summary table: MTech CGPA 9.27, BE CGPA 8.28, 96.89 percent retrieval accuracy in TruthLens AI, 700 plus multilingual records, 50 plus regulatory circulars parsed, 29 public repos, 1 registered design, 5 certifications" />
 </p>
 
 <h2 id="featured-work"><code>In [3]</code> Featured work</h2>
@@ -36,15 +36,15 @@ I'm a Data Analyst and AI developer finishing an MTech in Computer Engineering a
 | [**Food Monk ERP**](https://github.com/aayushi-29/FM-ERP) | Role-based ERP for a food product company: CRM, projects, product formulations and trials, documents, costing and invoices. | TypeScript |
 
 <p align="center">
-  <img src="assets/toolkit.svg" width="100%" alt="Toolkit. Analyse: Python, SQL, Pandas, NumPy, Excel, Statistics, ETL, Jupyter. Visualise: Power BI, SAP Analytics Cloud, Google Analytics, Streamlit, Dashboards. Model: Scikit-learn, NLP, Deep Learning, LLMs, RAG, LangChain, FAISS, Embeddings. Ship: FastAPI, REST APIs, React, JavaScript, TypeScript, Go, AWS S3 and RDS, Git" />
+  <img src="assets/toolkit-v2.svg" width="100%" alt="Toolkit. Analyse: Python, SQL, Pandas, NumPy, Excel, Statistics, ETL, Jupyter. Visualise: Power BI, SAP Analytics Cloud, Google Analytics, Streamlit, Dashboards. Model: Scikit-learn, NLP, Deep Learning, LLMs, RAG, LangChain, FAISS, Embeddings. Ship: FastAPI, REST APIs, React, JavaScript, TypeScript, Go, AWS S3 and RDS, Git" />
 </p>
 
 <p align="center">
-  <img src="assets/languages.svg" width="100%" alt="Bar chart of the main language of each public repo: Jupyter Notebook 10, HTML 4, TypeScript 3, JavaScript 3, Java 2, Python 2, Go 1" />
+  <img src="assets/languages-v2.svg" width="100%" alt="Bar chart of the main language of each public repo: Jupyter Notebook 10, HTML 4, TypeScript 3, JavaScript 3, Java 2, Python 2, Go 1" />
 </p>
 
 <p align="center">
-  <img src="assets/journey.svg" width="100%" alt="Timeline: BE in Computer Engineering at St. John from December 2021 to June 2025, design registered in September 2025, MTech at DJ Sanghvi from September 2025 to June 2027, Data Analyst Intern at Food Monk Innovations from January to April 2026" />
+  <img src="assets/journey-v2.svg" width="100%" alt="Timeline: BE in Computer Engineering at St. John from December 2021 to June 2025, design registered in September 2025, MTech at DJ Sanghvi from September 2025 to June 2027, Data Analyst Intern at Food Monk Innovations from January to April 2026" />
 </p>
 
 <h2><code>In [7]</code> Certifications and research</h2>
@@ -67,7 +67,7 @@ Smaller machine learning notebooks, each one a full loop of EDA, features, model
 [Iris classification](https://github.com/aayushi-29/oibsip_taskno_01_IRIS-FLOWER-CLASSIFICATION)
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="An empty notebook cell: your dataset, my notebook, let's talk" />
+  <img src="assets/footer-v2.svg" width="100%" alt="An empty notebook cell: your dataset, my notebook, let's talk" />
   <br/>
   <a href="https://linkedin.com/in/aayushi-save">Say hello on LinkedIn</a>
 </p>
